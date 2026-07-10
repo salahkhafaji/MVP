@@ -1,0 +1,163 @@
+=====================================================
+MARKETING INTELLIGENCE PLATFORM - MVP PHASES PLAN
+=====================================================
+Document Type: Business/Planning Overview (Non-Technical)
+Purpose: Defines the recommended build order, contents, 
+         time estimate, and cost of each phase.
+
+
+=====================================================
+CURRENT RECOMMENDED ORDER (FREE-FIRST APPROACH)
+=====================================================
+
+-----------------------------------------------------
+PHASE 1: INTELLIGENCE CORE
+-----------------------------------------------------
+Time Estimate : 5-7 days
+Cost Estimate : $0 (free tools only)
+
+Contains:
+- Trends monitoring
+- News monitoring
+- Brand mentions monitoring
+- Push notifications / alerts
+- Basic dashboard to view results
+
+Goal: Prove the concept works using only free data 
+sources, no paid tools required.
+
+
+-----------------------------------------------------
+PHASE 2: MEASUREMENT & DASHBOARD BASICS
+-----------------------------------------------------
+Time Estimate : 5-7 days
+Cost Estimate : $0 - $10 / month
+
+Contains:
+- Proper KPI charts and visual reporting
+- Historical data view (see past data over time)
+- Forecast vs Actual placeholder view
+- Upgraded data storage for larger data volume
+
+Goal: Make the collected data look valuable and 
+presentable — this is what impresses people in a demo.
+
+
+-----------------------------------------------------
+PHASE 3: BUSINESS KNOWLEDGE LAYER
+-----------------------------------------------------
+Time Estimate : 4-6 days
+Cost Estimate : $0
+
+Contains:
+- Manual data entry for business information
+- Product information
+- Customer information
+- Competitor information
+(Advanced "Knowledge Graph" feature postponed to a 
+later stage, not needed yet)
+
+Goal: Build the knowledge base manually before 
+automating it, at no cost.
+
+
+-----------------------------------------------------
+PHASE 4: DECISION / STRATEGY ENGINE
+-----------------------------------------------------
+Time Estimate : 7-10 days
+Cost Estimate : ~$20 - $50 / month (AI usage costs)
+
+Contains:
+- AI-generated recommendations
+- Opportunity scoring
+- Automated SWOT analysis
+- Simple budget allocation suggestions
+(Full advanced budget modeling postponed to Phase 6)
+
+Goal: First phase where real money starts being spent, 
+in exchange for real AI-powered insights.
+
+
+-----------------------------------------------------
+PHASE 5: EXECUTION ENGINE
+-----------------------------------------------------
+Time Estimate : 7-10 days
+Cost Estimate : ~$25 - $60 / month
+
+Contains:
+- Automated workflows (using an automation tool)
+- Email actions
+- WhatsApp messaging actions
+- CRM actions (customer relationship updates)
+
+Goal: Turn insights into automatic actions instead of 
+just reports.
+
+
+-----------------------------------------------------
+PHASE 6: AI SCIENCE LAYER (ADVANCED MODELING)
+-----------------------------------------------------
+Time Estimate : 2-4 weeks (minimum)
+Cost Estimate : Mostly free tools, but requires large 
+                amounts of historical business data
+
+Contains:
+- Advanced media mix modeling
+- Predictive forecasting
+- Budget optimizer
+- Incrementality testing (measuring true impact of 
+  spend)
+
+Goal: This is the most advanced phase and realistically 
+requires real historical data from actual paying 
+customers before it can be done properly. Not part of 
+the early MVP.
+
+
+=====================================================
+COMPARISON: ORIGINAL PLAN vs CURRENT PLAN
+=====================================================
+
+ORIGINAL PHASES (given at the start of the chat):
+
+Phase 1 - Intelligence Core (MVP)
+Phase 2 - Knowledge Engine
+Phase 3 - Strategy Engine
+Phase 4 - Execution Engine
+Phase 5 - Measurement Engine
+Phase 6 - AI Science Layer
+
+-----------------------------------------------------
+
+CURRENT PHASES (reorganized, free-first order):
+
+Phase 1 - Intelligence Core
+Phase 2 - Measurement & Dashboard Basics
+Phase 3 - Business Knowledge Layer
+Phase 4 - Decision / Strategy Engine
+Phase 5 - Execution Engine
+Phase 6 - AI Science Layer
+
+-----------------------------------------------------
+
+KEY DIFFERENCE:
+
+The "Measurement" phase was moved from position 5 to 
+position 2. 
+
+Reason: A working dashboard that displays collected 
+data in a clear and appealing way creates more impact 
+in an early demo than waiting until later phases. It 
+also costs little to nothing to build at this stage, 
+matching the "use free things first, invest later" 
+approach.
+
+All other phases keep the same overall meaning and 
+content as originally planned, only reordered to 
+prioritize low-cost / no-cost phases first, and delay 
+paid or resource-heavy phases until the concept is 
+proven.
+
+=====================================================
+END OF DOCUMENT
+=====================================================
